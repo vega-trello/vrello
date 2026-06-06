@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/vega-trello/trello-front
+[submodule "backend"]
+	path = backend
+	url = https://github.com/vega-trello/trello-back
